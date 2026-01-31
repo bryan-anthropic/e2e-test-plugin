@@ -1,0 +1,14 @@
+{
+  "name": "e2e-test-plugin",
+  "version": "1.0.0",
+  "description": "E2E test plugin for component detection",
+  "author": {
+    "name": "Bryan Thompson",
+    "email": "bthompson@anthropic.com"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/bryan-anthropic/e2e-test-plugin"
+  }
+}
